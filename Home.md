@@ -1,0 +1,12 @@
+# Welcome to the FTC EventSim wiki!
+
+Details coming soon on topics such as:
+
+* Swiss Tourament Scheduling
+* Fold vs. Slide
+* How 2v2 matching is done in detail
+* OPR Calculation
+* Score randomness and distribution analysis
+* Analysis of actual tournament data
+* Study files, scripts, and results
+* Analysis of study results
