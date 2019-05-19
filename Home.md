@@ -6,7 +6,7 @@ Details coming soon on topics such as:
 * Fold vs. Slide
 * How 2v2 matching is done in detail
 * OPR Calculation
-* Score randomness and distribution analysis
+* [Score randomness and distribution analysis](https://github.com/cspohr5119/ftc-event-sim/wiki/Score-Randomness-and-Distribution)
 * Analysis of actual tournament data
 * Study files, scripts, and results
 * Analysis of study results
