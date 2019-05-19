@@ -2,7 +2,7 @@
 
 Details coming soon on topics such as:
 
-* Swiss Tournament Scheduling
+* [Swiss Tournament Scheduling](https://github.com/cspohr5119/ftc-event-sim/wiki/Swiss-Tournament-Scheduling)
 * Fold vs. Slide
 * How 2v2 matching is done in detail
 * OPR Calculation
