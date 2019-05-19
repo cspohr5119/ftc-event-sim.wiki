@@ -5,7 +5,7 @@ I then copied the match results into a [Google sheet here](https://docs.google.c
 
 ![2019 Detroit Edison Actual Scores % diff from PPM](https://github.com/cspohr5119/ftc-event-sim/blob/master/SupportingData/RandomDistribution/HistogramActual.PNG?raw=true)
 
-Looking at the shape of the histogram, it didn't seem bell-shaped.  I checked through all the [supported random distributions in supported by Math.NET Numerics](https://numerics.mathdotnet.com/Probability.html), which is the open source math library I'm using for OPR calculations, so I had some options.  Fortunately, [Laplace distribution](https://en.wikipedia.org/wiki/Laplace_distribution) had a very similar shape, so there was a path forward.
+Looking at the shape of the histogram, it didn't seem bell-shaped.  I checked through all the [supported random distributions in Math.NET Numerics](https://numerics.mathdotnet.com/Probability.html), which is the open source math library I'm using for OPR calculations, so I had some options.  Fortunately, [Laplace distribution](https://en.wikipedia.org/wiki/Laplace_distribution) had a very similar shape, so there was a path forward.
 
 ## Modelling the random score generator
 This was a lot of trial and error.  I set up a new [options file](https://github.com/cspohr5119/ftc-event-sim/blob/master/SupportingData/RandomDistribution/TestRandomDistributionRandom.xml) to run the same 2019 Detroit Edison event, using the actual schedule, but generating scores randomly.  I experimented in the code with different distribution models including Normal, Cauchy, and Laplace.  Laplace was the most promising.
