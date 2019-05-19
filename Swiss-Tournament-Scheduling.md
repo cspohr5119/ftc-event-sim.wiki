@@ -71,13 +71,13 @@ There are situations that make the pairing a little more complicated.
 
 *    The teams in the 1v1 matchup have played each other before
 
-*    The teams in a proposed allignment have alligned before
+*    The teams in a proposed alignment have aligned before
 
 To address the odd number problem, most systems will just "pull in" the top team from the next lower group.  So, if you have 7 RP=4 teams to schedule, pull in the top team from the RP=2 group.
 
-The prior opponents problem is tricker.  Most systems will find the next best choice.  So take the neighbor of the proposed opponent, ranked 1 above or below by TBP and trade opponents.  But what if that sets up a new conflict?  This gets pretty wicked when trying to write a program to do this.
+The prior opponents problem is trickier.  Most systems will find the next best choice.  So take the neighbor of the proposed opponent, ranked 1 above or below by TBP and trade opponents.  But what if that sets up a new conflict?  This gets pretty wicked when trying to write a program to do this.
 
-Fortunately, this has been tacked by others before us.  I came across this excellent [article](https://www.leaguevine.com/blog/18/swiss-tournament-scheduling-leaguevines-new-algorithm/) where a Swiss pairing algorith was implemented using a "Minimum Cost Perfect Matching" solver written in Python.  The article walks through it, the sover is open source, and seemed within reach for FTC purposes.
+Fortunately, this has been tacked by others before us.  I came across this excellent [article](https://www.leaguevine.com/blog/18/swiss-tournament-scheduling-leaguevines-new-algorithm/) where a Swiss pairing algorithm was implemented using a "Minimum Cost Perfect Matching" solver written in Python.  The article walks through it, the code is open source, and seemed within reach for FTC purposes.
 
 Suffice it to say that I managed to get this working in FTC EventSim, and will devote a separate article for the implementation details.  What you get is an optimal pairing of 1v1 matchups by Fold or Slide, minimizing the amount of damage by the complications
 above.
@@ -89,8 +89,7 @@ The idea I had was to go ahead and schedule the first two rounds up front. Eithe
 
 Round 1 finishes, and Round 2 begins with no interruption.  Meanwhile, in the background, as soon as Round 1 finishes, the schedule for Round 3 is generated and displayed on screens, and maybe even printed and passed out (but eh... that's a lot of paper).
 
-Then, similarly, when Round 2 finishes, Round 4 is scheduled, and there is no break between Roun 2 and 3.  We'll always be
-scheduling a round ahead of what's currently being played.
+Then, similarly, when Round 2 finishes, Round 4 is scheduled, and there is no break between Round 2 and 3.  We'll always be scheduling a round ahead of what's currently being played.
 
 For multi-day tournaments such as the World Championships, we can get even fancier.  If you have 2 matches on day 1, 5 matches on day 2, and 2 matches on day 3, then:
 
