@@ -2,7 +2,7 @@
 
 Details coming soon on topics such as:
 
-* Swiss Tourament Scheduling
+* Swiss Tournament Scheduling
 * Fold vs. Slide
 * How 2v2 matching is done in detail
 * OPR Calculation
