@@ -9,5 +9,6 @@ Details coming soon on topics such as:
 * [Score randomness and distribution analysis](https://github.com/cspohr5119/ftc-event-sim/wiki/Score-Randomness-and-Distribution)
 * [Analysis of actual tournament data](https://github.com/cspohr5119/ftc-event-sim/wiki/Analysis-of-Actual-Tournament-Data)
 * [Validating the Simulator - Test Cases](https://github.com/cspohr5119/ftc-event-sim/wiki/Validation-Test-Cases)
-* Study files, scripts, and results
+* [Playing with TBP](https://github.com/cspohr5119/ftc-event-sim/wiki/TBP-=-%5BLosingScore%5D---%5BOwnScore%5D)
+* More Study files, scripts, and results
 * Analysis of study results
