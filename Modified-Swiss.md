@@ -12,9 +12,9 @@ This first batch uses the Fold method to pair opponents.  Slide follows...
 
 [Houston Jemison 2018 Mod Swiss Fold TBP Options File](https://github.com/cspohr5119/ftc-event-sim/blob/master/SupportingData/StudyOptionFiles/HouJemModSwissOwnPlusLosingTBP.xml)
 
-[Detroit Edison 2019 Mod Swiss Fold Results](https://docs.google.com/spreadsheets/d/1E_YOSLwvg_5i_JcyLvdDWHoHUP5VHDjJJ9sUwMBhqyI/edit?usp=sharing)
+[Detroit Edison 2019 Mod Swiss TBP Fold Results](https://docs.google.com/spreadsheets/d/1E_YOSLwvg_5i_JcyLvdDWHoHUP5VHDjJJ9sUwMBhqyI/edit?usp=sharing)
 
-[Houston Jemison 2018 Mod Swiss Fold Results](https://docs.google.com/spreadsheets/d/1pHrGJR98UaSd1XllmRk3d-2HU7elHuhJjmpd8gquPr8/edit?usp=sharing)
+[Houston Jemison 2018 Mod Swiss TBP Fold Results](https://docs.google.com/spreadsheets/d/1pHrGJR98UaSd1XllmRk3d-2HU7elHuhJjmpd8gquPr8/edit?usp=sharing)
 
 This next batch switches to Slide to pair opponents.
 
@@ -22,6 +22,6 @@ This next batch switches to Slide to pair opponents.
 
 [Houston Jemison 2018 Mod Swiss Slide TBP Options File](https://github.com/cspohr5119/ftc-event-sim/blob/master/SupportingData/StudyOptionFiles/HouJemModSwissSlideOwnPlusLosingTBP.xml)
 
-[Detroit Edison 2019 Mod Swiss Slide Results](https://docs.google.com/spreadsheets/d/1ocwlsQJGaysptaVhnErsVcBF8esTUxc4GHALFB9v8dg/edit?usp=sharing)
+[Detroit Edison 2019 Mod Swiss Slide TBP Results](https://docs.google.com/spreadsheets/d/1ocwlsQJGaysptaVhnErsVcBF8esTUxc4GHALFB9v8dg/edit?usp=sharing)
 
-[Houston Jemison 2018 Mod Swiss Slide Results](https://docs.google.com/spreadsheets/d/1LI9HeoShnxoXpxuB5GfMyMSP3wMDFMvsu1AlvHHV_TY/edit?usp=sharing)
+[Houston Jemison 2018 Mod Swiss Slide TBP Results](https://docs.google.com/spreadsheets/d/1LI9HeoShnxoXpxuB5GfMyMSP3wMDFMvsu1AlvHHV_TY/edit?usp=sharing)
