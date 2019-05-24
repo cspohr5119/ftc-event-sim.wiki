@@ -13,6 +13,6 @@ These options output only the final ranking details.  I piped them into a text f
 
 ## Results and Charts
 
-[Detroit Edison 2019 Actual Schedule and Scores](https://docs.google.com/spreadsheets/d/1mxb_DSXZ0qvXln14O5p8sXn8chR3pn30zSbPQExYBSE/edit?usp=sharing)
+[Detroit Edison 2019 Charts from Actual Schedule and Scores](https://docs.google.com/spreadsheets/d/1mxb_DSXZ0qvXln14O5p8sXn8chR3pn30zSbPQExYBSE/edit?usp=sharing)
 
-[Houston Jemison 2018 Actual Schedule and Scores](https://docs.google.com/spreadsheets/d/1pEB4jxd-ZNwZpeep2_gtYOrrVBwWQ7tyKOrhqWEvuDo/edit?usp=sharing)
+[Houston Jemison 2018 Charts from Actual Schedule and Scores](https://docs.google.com/spreadsheets/d/1pEB4jxd-ZNwZpeep2_gtYOrrVBwWQ7tyKOrhqWEvuDo/edit?usp=sharing)
