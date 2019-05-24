@@ -12,7 +12,9 @@ If the simulator is reasonable, it will produce charts that look similar to the 
 [Houston Jemison 2019 Random Option](https://github.com/cspohr5119/ftc-event-sim/blob/master/SupportingData/StudyOptionFiles/HouJemRandomRankings.xml)
 
 [Detroit Edison 2019 Actual Results](https://docs.google.com/spreadsheets/d/1mxb_DSXZ0qvXln14O5p8sXn8chR3pn30zSbPQExYBSE/edit?usp=sharing)
+
 [Detroit Edison 2019 Random Results](https://docs.google.com/spreadsheets/d/12VGcaGh9CaTsfyy6rsulzKKjMypfOdtayndwVbSK130/edit?usp=sharing)
 
 [Houston Jemison 2018 Actual Results](https://docs.google.com/spreadsheets/d/1pEB4jxd-ZNwZpeep2_gtYOrrVBwWQ7tyKOrhqWEvuDo/edit?usp=sharing)
+
 [Houston Jemison 2018 Random Results](https://docs.google.com/spreadsheets/d/1GkC4b_5unPlxNtYl9LgCWN3ifDW7qkc6HaQapv0FkqQ/edit?usp=sharing)
