@@ -7,7 +7,7 @@ To generate these spreadsheets, I used the following Options files:
 
 [Detroit Edison 2019](https://github.com/cspohr5119/ftc-event-sim/blob/master/SupportingData/StudyOptionFiles/DetEdActualRankings.xml) - 80 teams
 
-[Houston Jemison 2018](https://github.com/cspohr5119/ftc-event-sim/blob/master/SupportingData/StudyOptionFiles/HouJemActualRankings.xml)
+[Houston Jemison 2018](https://github.com/cspohr5119/ftc-event-sim/blob/master/SupportingData/StudyOptionFiles/HouJemActualRankings.xml) - 64 teams
 
 These options output only the final ranking details.  I piped them into a text file, then pasted them into the first tab of each workbook.
 
