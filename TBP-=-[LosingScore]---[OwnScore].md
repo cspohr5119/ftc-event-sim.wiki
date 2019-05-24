@@ -6,9 +6,9 @@ Options are available to calculate based on any expression containing [WinningSc
 
 [Detroit Edison 2019 Options File](https://github.com/cspohr5119/ftc-event-sim/blob/master/SupportingData/StudyOptionFiles/DetEdOwnPlusLosingTBP.xml)
 
-[Detroit Edison 2019 TBP Results](https://docs.google.com/spreadsheets/d/1M2wqhoPWRdxCH-63wn8p9ggftTO1ehIiVR8E47ylPAs/edit?usp=sharing)
-
 [Houston Jemison 2018 Options File](https://github.com/cspohr5119/ftc-event-sim/blob/master/SupportingData/StudyOptionFiles/HouJemSwissOwnPlusLosingTBP.xml)
+
+[Detroit Edison 2019 TBP Results](https://docs.google.com/spreadsheets/d/1M2wqhoPWRdxCH-63wn8p9ggftTO1ehIiVR8E47ylPAs/edit?usp=sharing)
 
 [Houston Jemison 2018 TBP Results](https://docs.google.com/spreadsheets/d/1-eZKJ0pNAJjlSTLnEmyUpDMx8ZLu3xGIRi2JFNQj4dU/edit?usp=sharing)
 
