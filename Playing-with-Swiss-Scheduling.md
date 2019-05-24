@@ -16,10 +16,10 @@ Points are calculated by adding some randomness to the teams' fixed PPM values. 
 [Houston Jemison 2018 Swiss Results]()
 
 ## Alternate TBP = LosingScore + OwnScore
-[Detroit Edison 2019 Swiss TBP Options File](https://github.com/cspohr5119/ftc-event-sim/blob/master/SupportingData/StudyOptionFiles/DetEdSwissOwnPlusLosingTBP.xml)
+[Detroit Edison 2019 Swiss Alt TBP Options File](https://github.com/cspohr5119/ftc-event-sim/blob/master/SupportingData/StudyOptionFiles/DetEdSwissOwnPlusLosingTBP.xml)
 
-[Houston Jemison 2018 Swiss TBP Options File](https://github.com/cspohr5119/ftc-event-sim/blob/master/SupportingData/StudyOptionFiles/HouJemSwissOwnPlusLosingTBP.xml)
+[Houston Jemison 2018 Swiss Alt TBP Options File](https://github.com/cspohr5119/ftc-event-sim/blob/master/SupportingData/StudyOptionFiles/HouJemSwissOwnPlusLosingTBP.xml)
 
-[Detroit Edison 2019 Swiss Results](https://docs.google.com/spreadsheets/d/1gLbLl6A9_jnbPDPYToNWYaxY4NfuuAtezx6HVockGc0/edit?usp=sharing)
+[Detroit Edison 2019 Swiss Alt TBP Results](https://docs.google.com/spreadsheets/d/1gLbLl6A9_jnbPDPYToNWYaxY4NfuuAtezx6HVockGc0/edit?usp=sharing)
 
-[Houston Jemison 2018 Swiss Results]()
+[Houston Jemison 2018 Swiss Alt TBP Results](https://docs.google.com/spreadsheets/d/1pHrGJR98UaSd1XllmRk3d-2HU7elHuhJjmpd8gquPr8/edit?usp=sharing)
