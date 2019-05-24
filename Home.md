@@ -10,5 +10,6 @@ Details coming soon on topics such as:
 * [Analysis of actual tournament data](https://github.com/cspohr5119/ftc-event-sim/wiki/Analysis-of-Actual-Tournament-Data)
 * [Validating the Simulator - Test Cases](https://github.com/cspohr5119/ftc-event-sim/wiki/Validation-Test-Cases)
 * [Playing with TBP](https://github.com/cspohr5119/ftc-event-sim/wiki/TBP-=-%5BLosingScore%5D---%5BOwnScore%5D)
+* [Playing with Swiss scheduling](https://github.com/cspohr5119/ftc-event-sim/wiki/Playing-with-Swiss-Scheduling)
 * More Study files, scripts, and results
 * Analysis of study results
