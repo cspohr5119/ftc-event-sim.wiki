@@ -1,6 +1,6 @@
 # Welcome to the FTC EventSim wiki!
 
-Details coming soon on topics such as:
+Dig in to the details.  If I haven't linked it, it's because I haven't written it yet!
 
 * [Swiss Tournament Scheduling](https://github.com/cspohr5119/ftc-event-sim/wiki/Swiss-Tournament-Scheduling)
 * Fold vs. Slide
