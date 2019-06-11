@@ -38,7 +38,7 @@ The following charts demonstrate the improved correlation between ranking order 
 
 ![Detroit Edison 2019 Actual OPR vs Rank](https://github.com/cspohr5119/ftc-event-sim/blob/master/SupportingData/Images/Detroit%20Edison%202019%20Actual%20OPR%20vs%20Rank.png)
 
-![Detroit Edison 2019 TBP OwnScore OPR vs Rank](https://github.com/cspohr5119/ftc-event-sim/blob/master/SupportingData/Images/Detroit%20Edison%202019%20RP%20OwnScore%20OPR%20vs%20Rank.png)
+![Detroit Edison 2019 TBP OwnScore OPR vs Rank](https://github.com/cspohr5119/ftc-event-sim/blob/master/SupportingData/Images/Detroit%20Edison%202019%20TBP%20OwnScore%20OPR%20vs%20Rank.png)
 
 ![Detroit Edison 2019 RP OwnScore OPR vs Rank](https://github.com/cspohr5119/ftc-event-sim/blob/master/SupportingData/Images/Detroit%20Edison%202019%20RP%20OwnScore%20OPR%20vs%20Rank.png)
 
