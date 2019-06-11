@@ -45,3 +45,5 @@ The following charts demonstrate the improved correlation between ranking order 
 ![Detroit Edison 2019 Straight Swiss Scheduling OPR vs Rank](https://github.com/cspohr5119/ftc-event-sim/blob/master/SupportingData/Images/Detroit%20Edison%202019%20Straight%20Swiss%20Scheduling%20OPR%20vs%20Rank.png)
 
 ![Detroit Edison 2019 FTC-Modified Swiss Scheduling OPR vs Rank](https://github.com/cspohr5119/ftc-event-sim/blob/master/SupportingData/Images/Detroit%20Edison%202019%20FTC-Modified%20Swiss%20Scheduling%20OPR%20vs%20Rank.png)
+
+Full paper: [On Improving FTC Ranking](https://github.com/cspohr5119/ftc-event-sim/raw/master/SupportingData/PDF/On%20Improving%20Ranking%20in%20FTC.pdf) (pdf)
