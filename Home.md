@@ -2,6 +2,8 @@
 
 Dig in to the details.  If I haven't linked it, it's because I haven't written it yet!
 
+* [White Paper Executive Summary](https://github.com/cspohr5119/ftc-event-sim/wiki/White-Paper-Summary)
+* [On Improving FTC Ranks](https://github.com/cspohr5119/ftc-event-sim/raw/master/SupportingData/PDF/On%20Improving%20Ranking%20in%20FTC.pdf) full paper (pdf)
 * [Swiss Tournament Scheduling](https://github.com/cspohr5119/ftc-event-sim/wiki/Swiss-Tournament-Scheduling)
 * Fold vs. Slide
 * How 2v2 matching is done in detail
