@@ -9,7 +9,7 @@ I updated the simulator code to support the new TBP calculation via the TBPExpre
 
 The simulator still ranks and reports teams on total RP and TBP, which in the end, will result in the same rank orders.  I did this to make comparisons with other models easier, and because changing this will take some time and I haven't decided if I really want to do that yet.  For now, when using the suggested TBPExpression, you'll get total TBP and RP instead of averages.  The rankings will be the same either way, and by using the totals, you're comparing apples to apples.
 
-So, how does this new TBP rule affect the quality of rankings?  Almost none.  For small league events of 12 teams, things actually get worse.  Bigger tournaments see less than 2% improvement.  For 80-team events, it's about a 5% improvement, but only in the correlation measurement.  The Top 7 figures show no improvement.
+So, how does this new TBP rule affect the quality of rankings?  Almost none.  For small league events of 12 teams, things actually get worse.  Bigger tournaments see no improvement and World Championship 80-team events, it's less than a 2% improvement, but only in the correlation measurement.  The Top 7 figures show no improvement.
 
 Here are the comparison summary graphs for various event sizes.  I ran 5000 trials and these are the average improvements for each event size. The new rule is represented as bars labeled "6-DropLowest".
 
