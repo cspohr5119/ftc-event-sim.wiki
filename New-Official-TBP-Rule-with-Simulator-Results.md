@@ -5,7 +5,7 @@ On June 10th 2019, FTC released [Game Manual I](https://www.firstinspires.org/si
 
 RP is also now based on averages instead of totals, but is still figured on Win=2, Tie=1, Loss=0.
 
-I updated the simulator code to support the new TBP calculation via the TBPExpression option.  For 5 matches, use TBPExpress="Top(4, [LosingScores]).  For 9 matches, use TBPExpression="Top(7, [LosingScore])"
+I updated the simulator code to support the new TBP calculation via the TBPExpression option.  For 5 matches, use TBPExpress="Top(4, [LosingScores]).  For 9 matches, use TBPExpression="Top(7, [LosingScores])"
 
 The simulator still ranks and reports teams on total RP and TBP, which in the end, will result in the same rank orders.  I did this to make comparisons with other models easier, and because changing this will take some time and I haven't decided if I really want to do that yet.  For now, when using the suggested TBPExpression, you'll get total TBP and RP instead of averages.  The rankings will be the same either way, and by using the totals, you're comparing apples to apples.
 
