@@ -23,9 +23,9 @@ The rules tested were:
 5-HighestScore - Each team's Tbp is the highest of their own match scores.<br/>
 6-DropLowest - The current 2019/2020 rule as described above.
 
-The heights of the bars represent percent improvements of the measurements below.  A 100% improvement would mean we've achieve rankings where teams are perfectly ordered by OPR.  See [On Improving Ranking in FTC](https://github.com/cspohr5119/ftc-event-sim/raw/master/SupportingData/PDF/On%20Improving%20Ranking%20in%20FTC.pdf) for a full discussion on how measurements were calculated and validated.
+The heights of the bars represent percent improvements of the measurements below.  A 100% improvement would mean we've achieved rankings where teams are perfectly ordered by OPR.  See [On Improving Ranking in FTC](https://github.com/cspohr5119/ftc-event-sim/raw/master/SupportingData/PDF/On%20Improving%20Ranking%20in%20FTC.pdf) for a full discussion on how measurements were calculated and validated.
 
-OPRDiffPctImp - Improvement of the average difference between a teams final rank, and their rank if ordered by OPR.
+OPRDiffPctImp - Improvement of the average difference between a team's final rank, and their rank if ordered by OPR.
 
 OPRTop7PctImp - Improvement of the average number of top 7 OPR teams in the top 7 ranks.
 
@@ -45,6 +45,6 @@ OPRCorPctImp - Improvement of the average Spearman Correlation Coefficient betwe
 
 ![Overall Average](https://github.com/cspohr5119/ftc-event-sim/blob/master/SupportingData/Images/Average%20Improvements%20Across%20All%20Events.png)
 
-All these graphs plus the raw results can be found on the Google sheet, [Ranking Study - TBP Test Cases with 2019 rule](https://docs.google.com/spreadsheets/d/1FmfRvHkPAhfLNGKR-5tGSIzW8pAvrkb5mn5JnViVVZ8/edit?usp=sharing)
+All these charts plus the raw results can be found on the Google sheet, [Ranking Study - TBP Test Cases with 2019 rule](https://docs.google.com/spreadsheets/d/1FmfRvHkPAhfLNGKR-5tGSIzW8pAvrkb5mn5JnViVVZ8/edit?usp=sharing)
 
 Note that the new rule (6-DropLowest) does not improves rankings overall when compared to doing nothing at all (0-LosingScore), and performs worse than all other TBP proposals tested (except 5-HighestScore, which made things far worse, but was tested for comparison).
