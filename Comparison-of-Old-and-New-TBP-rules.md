@@ -4,6 +4,6 @@ I was curious how the new TBP rule would have affected rankings at the 2019 Worl
 
 Here are the OPR vs Rank charts, old and new:
 
-![](https://github.com/cspohr5119/ftc-event-sim/blob/master/SupportingData/Images/Detroit%20Edison%202019%20Actual%20OPR%20vs%20Rank.png?raw=true)
+![](https://github.com/cspohr5119/ftc-event-sim/blob/master/SupportingData/Images/Detroit%20Edison%202019%20LosingScore%20OPR%20vs%20Rank.png?raw=true)
 
 ![](https://github.com/cspohr5119/ftc-event-sim/blob/master/SupportingData/Images/Detroit%20Edison%202019%20DropLowest%20OPR%20vs%20Rank.png?raw=true)
