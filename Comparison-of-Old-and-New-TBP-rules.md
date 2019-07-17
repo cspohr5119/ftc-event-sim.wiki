@@ -11,3 +11,9 @@ Here are the OPR vs Rank charts, old and new:
 For reference, here is Detroit Ochoa 2019...
 
 ![](https://github.com/cspohr5119/ftc-event-sim/blob/master/SupportingData/Images/Detroit%20Ochoa%202019%20TBP%20Rule%20Comparison.PNG?raw=true)
+
+Houston Franklin 2019
+![](https://github.com/cspohr5119/ftc-event-sim/blob/master/SupportingData/Images/Houston%20Franklin%202019%20TBP%20Rule%20Comparison.PNG?raw=true)
+
+Houston Jemison 2019
+![](https://github.com/cspohr5119/ftc-event-sim/blob/master/SupportingData/Images/Houston%20Jemison%202019%20TBP%20Rule%20Comparison.PNG?raw=true)
